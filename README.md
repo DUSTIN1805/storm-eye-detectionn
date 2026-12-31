@@ -209,7 +209,7 @@ Tất cả trên **tập val** hoặc ảnh mô phỏng. **Tập test chưa đư
 
 ## 6. Chạy thử
 
-### 8.1 Trên máy tính (kiểm tra trước khi đưa lên vệ tinh)
+### 6.1 Trên máy tính (kiểm tra trước khi đưa lên vệ tinh)
 
 ```bash
 unzip storm_detect.zip
@@ -230,14 +230,14 @@ Mỗi ảnh có thể đi kèm một file `.json` cùng tên để ra lat/lon. V
 
 Thiếu một mục thì chương trình in `KHÔNG XÁC ĐỊNH` và nêu thiếu gì. Quy ước dấu và trục của `roll`, `pitch`, `yaw` hiện là **giả định**, cần VinSpace xác nhận.
 
-### 8.2 Mã thoát
+### 6.2 Mã thoát
 
 - `0`: xử lý xong tất cả ảnh.
 - `1`: có ít nhất một ảnh lỗi (file hỏng, sai kích thước...). Các ảnh khác vẫn được xử lý.
 
 Mã lỗi ảnh: `E_READ` (không đọc được), `E_SIZE` (sai kích thước), `E_FOV` (khung quá hẹp, ví dụ SAT-7), `E_SCALE` (thiếu tỉ lệ), `E_BITDEPTH` (uint16 có giá trị lớn hơn 4095, không đoán).
 
-### 8.3 Trên Jetson / đưa vào vệ tinh
+### 6.3 Trên Jetson / đưa vào vệ tinh
 
 **Chưa làm và chưa kiểm chứng.** Khi VinSpace cho môi trường thử, cần đo lại:
 
